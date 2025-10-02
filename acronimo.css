@@ -1,0 +1,97 @@
+/*resetear estílos del navegador*/
+/*para resetear estilos yq ue se pegue a la página*/
+*{
+    /*background-color: aquamarine;*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*La ventaja de usar variables es que cambia el color en todos los lados que se usa.*/
+:root{
+    --color-principal-fondo: #fde2e4;
+    --color-titulos: #90c0d6;
+    --color-texto: #006494;
+    --color-botones: #f20089;
+    --fuente-titulo: "Lexend Exa", sans-serif;
+    --fuente-subtitulos: "Open sans", sans-serif;
+    --estilo-fuente-subtitulo:italic;
+}
+
+body{
+     font-family: "Lexend Exa", sans-serif;
+    background-color: var(--color-principal-fondo);
+    color: var(--color-texto);
+    /*justify-content: center;Funciona con ciertos tipos de display*/
+   /* text-align: center;*/
+   display: flex;
+   justify-content: center;/*Se pone en body para que aplique a todo el cuerpo*/
+}
+
+.container{
+    /*El ancho máximo que quiero que ocupe en pantallas grandes*/
+    /*margin: 40px auto 0 auto;*/
+    max-width: 800px;
+    width: 100%;
+}
+
+.page-header{
+    text-align: center;
+    margin-bottom: 40px;/*Crea espacio debajo de header*/
+    margin-top: 40px;
+}
+
+h1{
+    font-size: 30px;
+    color: var(--color-titulos);
+    /*margin-bottom: 20px;Espaciado hacia abajo*/    
+}
+/*permite seleccionar el elemento dentro de una etiqueta, relación padre- descendiente*/
+.page-header p{
+    margin-top: 30px;
+}
+/*h1{
+    color: palevioletred !important; Eso no se debe usar a menos que sea muy necesario.
+}*/
+
+
+
+#subtitle{
+    font-family: var(--fuente-subtitulos);
+    color: var(--color-texto);
+    font-style: var(--estilo-fuente-subtitulo);
+}
+
+/*Tarjeta*/
+.card{
+    background-color: #c9f2ff;
+    border: 1px solid black;
+    border-radius: 16px;/*redondeado de las esquinas*/
+    padding: 20px;/*interno*/
+    margin: 25px;/*externo*/
+    /*Flexbox*/
+    display: flex;/*Convierte el contenedor en un contenedor flexible*/
+    align-items: center;/*Alínea los elementos del contendeor al centro*/
+    gap: 100px; /*Crear un espacio de 40 px entre cada elemento*/
+}
+
+/*Selector de pseudoclase. Hoover da un estado momentáneo cuando se pasa el mouse*/
+.card:hover{
+    transform: translateY(-5px);  /*Mueve la tarjeta hacia arriba*/
+    box-shadow: 10px 5px 5px grey;
+}
+
+/*Pseudoelementos permite añadir estilos a un elemento*/
+h2{
+    font-size: 4em;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+button{
+    background-color: var(--color-botones);
+    border: 2px solid, snow;
+    box-shadow: 10px 5px 5px grey;
+}
